@@ -1,0 +1,68 @@
+
+/* Simple styles for invitation */
+:root{
+  --green:#1f8a2e;
+  --light-green:#eaf3ea;
+  --text:#111;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: "Times New Roman", Times, serif;color:var(--text);background:#fff}
+a{color:var(--green)}
+
+/* Fullscreen section */
+.section{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  padding:40px 20px;
+}
+
+/* Page1 background and blur */
+.page1{
+  color:#000;
+  text-align:center;
+  overflow:hidden;
+}
+.page1 .bg{
+  position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(6px) brightness(0.9);opacity:0.9;
+}
+.page1 .overlay{
+  position:absolute;inset:0;background:rgba(255,255,255,0.35);
+}
+.page1 .content{position:relative;z-index:2;max-width:900px;padding:20px}
+.page1 h1{font-size:48px;margin:0 0 12px;font-weight:700;font-style:italic}
+.page1 p.lead{font-size:20px;margin:0 0 40px;font-style:italic}
+.page1 p.scrolltxt{font-family:Calibri, sans-serif;font-style:normal;font-size:14px;opacity:0.9;margin-top:60px}
+
+/* Page2 */
+.page2{background:var(--light-green);flex-direction:column;padding-top:60px;padding-bottom:80px}
+.info-card{background:rgba(255,255,255,0.6);padding:30px;border-radius:10px;max-width:760px;width:100%;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.info-card h2{margin:0 0 10px;font-size:34px}
+.info-grid{display:flex;gap:20px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.info-grid .col{min-width:150px}
+
+/* map / button */
+.btn-map{display:inline-block;background:var(--green);color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none}
+
+/* countdown */
+.countdown{margin-top:18px;display:flex;gap:18px;justify-content:center}
+.countdown .item{text-align:center}
+.countdown .num{font-size:28px;font-weight:700}
+
+/* RSVP page */
+.rsvp-bg{position:relative;background-size:cover;background-position:center;min-height:100vh;display:flex;align-items:flex-end;justify-content:center;padding:20px}
+.rsvp-form{background:rgba(255,255,255,0.9);padding:18px;border-radius:8px;max-width:360px;width:100%;box-shadow:0 8px 20px rgba(0,0,0,0.15);margin-bottom:30px}
+.rsvp-form label{display:block;margin-bottom:6px;font-weight:600;text-align:center}
+.rsvp-form input[type=text]{width:100%;padding:8px;border-radius:4px;border:1px solid #ccc;margin-bottom:12px}
+.rsvp-form button{background:var(--green);color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer;display:block;margin:0 auto}
+
+/* thank you */
+.thanks{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+
+/* responsive */
+@media(max-width:600px){
+  .page1 h1{font-size:36px}
+  .page1 p.lead{font-size:18px}
+}

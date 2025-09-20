@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katılım Bildirimi - Tuğçe & Tayfur</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="rsvp-bg" style="background-image:url('assets/ISTEME.jpg');">
+    <form class="rsvp-form" action="https://formsubmit.co/tt16052025@gmail.com" method="POST">
+      <label for="name">Adınız Soyadınız:</label>
+      <input type="text" id="name" name="Adiniz" required>
+
+      <label for="count">Katılımcı Sayısı:</label>
+      <input type="text" id="count" name="KatilimciSayisi" required>
+
+      <!-- redirect after submit -->
+      <input type="hidden" name="_next" value="tesekkur.html">
+      <!-- disable captcha -->
+      <input type="hidden" name="_captcha" value="false">
+      <button type="submit">Gönder</button>
+    </form>
+  </div>
+</body>
+</html>
